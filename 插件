@@ -76,7 +76,7 @@ var WidgetMetadata = {
     modules: [
         // ---------------- 大栏目 1：二次元全境聚合 ----------------
         {
-            title: "🌸 动漫全境聚合",
+            title: "🌸 动 漫全境聚合",
             functionName: "routeAnimeOmni",
             type: "video",
             cacheDuration: 3600,
